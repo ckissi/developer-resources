@@ -306,6 +306,7 @@ A comprehensive collection of tools, libraries, and resources for web developers
 | [JSONPlaceholder](https://jsonplaceholder.typicode.com) | Free fake REST API for testing      |
 | [Dummy JSON](https://dummyjson.com/docs)                | Fake REST API with realistic data   |
 | [Mockaroo](https://www.mockaroo.com/)                   | Realistic test data generator       |
+| [DataSimula](https://datasimula.com/)                   | Repeatable, linked JSON fixtures    |
 | [JSON Server](https://github.com/typicode/json-server)  | Full fake REST API from JSON file   |
 | [SWAPI](https://swapi.dev)                              | Star Wars API for testing           |
 
