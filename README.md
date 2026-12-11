@@ -396,6 +396,7 @@ A comprehensive collection of tools, libraries, and resources for web developers
 | [Unstuck Study](https://unstuckstudy.com/)             | Convert videos to text and summaries  |
 | [Huemint](https://huemint.com/)                        | Machine learning color scheme creator |
 | [Khroma](http://khroma.co/)                            | AI that learns your color preferences |
+| [RecordToNotes](https://recordtonotes.com/)            | AI voice-to-notes transcription and summaries |
 
 ---
 
