@@ -447,6 +447,7 @@ A comprehensive collection of tools, libraries, and resources for web developers
 | [TemplateMo](https://templatemo.com/)                  | Free CSS templates for websites          |
 | [Theme Wagon](https://themewagon.com/theme-price/free) | Bootstrap templates and themes           |
 | [shadcn/ui](https://ui.shadcn.com/)                    | Re-usable component library              |
+| [Gelatin UI](https://gelatinui.com/) | React dashboard layouts and reusable components with editable source through shadcn. |
 | [HTMLrev](https://htmlrev.com/)                        | Free HTML templates for landing pages    |
 
 ### Logo & Favicon Generators
