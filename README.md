@@ -335,6 +335,7 @@ A comprehensive collection of tools, libraries, and resources for web developers
 | ------------------------------------------------ | -------------------------------------- |
 | [TinyPNG](https://tinypng.com/)                  | Smart PNG and JPEG compression         |
 | [Squoosh](https://squoosh.app/)                  | Advanced image compression in browser  |
+| [PNGFold](https://pngfold.top/en/)               | Batch PNG, JPG & WebP compression      |
 | [Remove.bg](https://www.remove.bg/)              | AI-powered background removal tool     |
 | [Unscreen](https://www.unscreen.com/)            | Remove video backgrounds automatically |
 | [Optimizeimages](https://www.optimizeimages.com) | Compress and convert images online     |
